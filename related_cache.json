@@ -296,7 +296,7 @@
   "3c817295-e616-803a-8f6e-f6f3441b9e09": {
     "v": 2,
     "query": "Deep gravity model",
-    "computedAt": "2026-11-24T00:57:49.234Z",
+    "computedAt": "2026-12-01T21:18:34.947Z",
     "results": [
       {
         "title": "Determining and detailing the structure model of the Earth’s crust in the East Vietnam Sea deep basin and adjacent areas using new seismic, OBS and gravity data",
@@ -338,7 +338,7 @@
   "3c817295-e616-8047-80ec-fd9de9f4e06b": {
     "v": 2,
     "query": "Quantum Choice Model QCM",
-    "computedAt": "2026-11-24T11:01:16.078Z",
+    "computedAt": "2026-12-01T21:18:36.245Z",
     "results": [
       {
         "title": "Q-SCM: A Quantum-Sequential Choice Model for Driver Mental State Evolution",
@@ -380,14 +380,14 @@
   "3c817295-e616-8077-90d9-ef180ecc2873": {
     "v": 2,
     "query": "BEVs non-exhaust emissions",
-    "computedAt": "2026-11-24T11:01:18.809Z",
+    "computedAt": "2026-12-01T21:18:42.540Z",
     "results": [
       {
-        "title": "Air Pollution Caused by Urban Transport: Meteorology and Downwind Dispersion of Near-Road Traffic Exhaust and Non-Exhaust Emissions",
-        "year": 2025,
-        "venue": "Water, Air and Soil Pollution",
-        "publicationDate": "2025-11-17",
-        "url": "https://www.semanticscholar.org/paper/aec1674b26921e3747c0cb5621473df54a86cf60"
+        "title": "Supplementary material to \"Quantifying the impact of vehicle fleet electrification on local aerosol concentrations in Helsinki using high-resolution Large Eddy Simulation\"",
+        "year": 2026,
+        "venue": "EGUsphere",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/33827b2ca0d8a5f3dd29dd28eae8e642891eb37b"
       },
       {
         "title": "Optimization of Metallic Substrate by 1D Simulations to Fulfill High Power Cold Start Conditions",
@@ -422,7 +422,7 @@
   "3c817295-e616-8024-88fe-de2faf34a632": {
     "v": 2,
     "query": "travelers need maas they differ attitude-based",
-    "computedAt": "2026-11-24T11:01:21.127Z",
+    "computedAt": "2026-12-01T21:18:46.624Z",
     "results": [
       {
         "title": "Клинико-психологический анализ факторов перинатальной тревоги и депрессии",
@@ -1010,7 +1010,7 @@
   "31117295-e616-806b-9e6a-d8c6e20f08ff": {
     "v": 2,
     "query": "transportation infrastructure policy evaluation",
-    "computedAt": "2026-11-24T11:01:27.162Z",
+    "computedAt": "2026-12-01T21:18:51.773Z",
     "results": [
       {
         "title": "EVALUATING INTEGRATED URBAN TRANSPORT POLICY THROUGH THE MIKROTRANS PROGRAM IN NORTH JAKARTA: AN APPLICATION OF AGUSTINO’S POLICY EVALUATION MODEL",
@@ -1094,7 +1094,7 @@
   "31017295-e616-80a4-a4af-ceff06ae5774": {
     "v": 2,
     "query": "Development integrated model mode choice assignment",
-    "computedAt": "2026-11-24T00:59:25.644Z",
+    "computedAt": "2026-12-01T21:18:53.548Z",
     "results": [
       {
         "title": "Analyzing Passengers' Mode Choice Behavior in an Integrated Urban Transport System: Application to BRT System at Ring Road in Greater Cairo",
@@ -1178,7 +1178,7 @@
   "31017295-e616-8014-832f-c7bdb6d62c14": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-11-24T00:59:40.585Z",
+    "computedAt": "2026-12-01T21:18:54.696Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -1304,7 +1304,7 @@
   "1d717295-e616-8081-9074-ea190e4e7b6f": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-11-24T21:18:11.777Z",
+    "computedAt": "2026-12-01T21:18:59.622Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -1388,7 +1388,7 @@
   "1b317295-e616-8089-b35d-cdf35035f6db": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-11-24T11:01:44.021Z",
+    "computedAt": "2026-12-01T21:19:02.810Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
