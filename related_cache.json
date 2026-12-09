@@ -296,7 +296,7 @@
   "3c817295-e616-803a-8f6e-f6f3441b9e09": {
     "v": 2,
     "query": "Deep gravity model",
-    "computedAt": "2026-12-01T21:18:34.947Z",
+    "computedAt": "2026-12-09T00:47:56.658Z",
     "results": [
       {
         "title": "Determining and detailing the structure model of the Earth’s crust in the East Vietnam Sea deep basin and adjacent areas using new seismic, OBS and gravity data",
@@ -338,7 +338,7 @@
   "3c817295-e616-8047-80ec-fd9de9f4e06b": {
     "v": 2,
     "query": "Quantum Choice Model QCM",
-    "computedAt": "2026-12-01T21:18:36.245Z",
+    "computedAt": "2026-12-09T00:47:58.016Z",
     "results": [
       {
         "title": "Q-SCM: A Quantum-Sequential Choice Model for Driver Mental State Evolution",
@@ -348,11 +348,11 @@
         "url": "https://www.semanticscholar.org/paper/e6ade8c333312d310c805203c040672b5fb847ee"
       },
       {
-        "title": "Supporting Information for Agent Choice via Quantum Flux in Living Systems",
+        "title": "Agent Choice via Quantum Flux in Living Systems",
         "year": 2026,
-        "venue": "European Journal of Applied Sciences",
-        "publicationDate": "2026-06-09",
-        "url": "https://www.semanticscholar.org/paper/577a3b715ad622d46c7173f7a81fa632003c81c2"
+        "venue": "",
+        "publicationDate": "2026-04-07",
+        "url": "https://www.semanticscholar.org/paper/cafeaebda5dd07c6be98a33cb40ad161f93034d1"
       },
       {
         "title": "Choice of Quantum Vacuum for Inflation Observables",
@@ -380,8 +380,15 @@
   "3c817295-e616-8077-90d9-ef180ecc2873": {
     "v": 2,
     "query": "BEVs non-exhaust emissions",
-    "computedAt": "2026-12-01T21:18:42.540Z",
+    "computedAt": "2026-12-09T00:48:04.327Z",
     "results": [
+      {
+        "title": "Orderly charging and discharging optimization method for microgrid electric vehicles based on HPSO-GASA",
+        "year": 2026,
+        "venue": "Transportation Safety and Environment",
+        "publicationDate": "2026-12-01",
+        "url": "https://www.semanticscholar.org/paper/2c36cbe9920b6117fe9724601063494f627b6518"
+      },
       {
         "title": "Supplementary material to \"Quantifying the impact of vehicle fleet electrification on local aerosol concentrations in Helsinki using high-resolution Large Eddy Simulation\"",
         "year": 2026,
@@ -404,13 +411,6 @@
         "url": "https://www.semanticscholar.org/paper/1e546ebaed0005cb336d6af3e335c224ac5779e8"
       },
       {
-        "title": "Do efflorescent salts from worn lead-acid automotive batteries represent potential non-exhaust emissions to urban pollution? A Pb isotope perspective.",
-        "year": 2025,
-        "venue": "Journal of Hazardous Materials",
-        "publicationDate": "2025-01-01",
-        "url": "https://www.semanticscholar.org/paper/f02ca4ba88c27d7f3a251675b16e140428c6cec5"
-      },
-      {
         "title": "Environmental and health impacts of banning passenger cars with internal combustion engines: A case study of Leeds, UK",
         "year": 2024,
         "venue": "Transportation Research Part D: Transport and Environment",
@@ -422,7 +422,7 @@
   "3c817295-e616-8024-88fe-de2faf34a632": {
     "v": 2,
     "query": "travelers need maas they differ attitude-based",
-    "computedAt": "2026-12-01T21:18:46.624Z",
+    "computedAt": "2026-12-09T00:48:05.142Z",
     "results": [
       {
         "title": "Клинико-психологический анализ факторов перинатальной тревоги и депрессии",
@@ -1010,7 +1010,7 @@
   "31117295-e616-806b-9e6a-d8c6e20f08ff": {
     "v": 2,
     "query": "transportation infrastructure policy evaluation",
-    "computedAt": "2026-12-01T21:18:51.773Z",
+    "computedAt": "2026-12-09T00:48:09.839Z",
     "results": [
       {
         "title": "EVALUATING INTEGRATED URBAN TRANSPORT POLICY THROUGH THE MIKROTRANS PROGRAM IN NORTH JAKARTA: AN APPLICATION OF AGUSTINO’S POLICY EVALUATION MODEL",
@@ -1094,7 +1094,7 @@
   "31017295-e616-80a4-a4af-ceff06ae5774": {
     "v": 2,
     "query": "Development integrated model mode choice assignment",
-    "computedAt": "2026-12-01T21:18:53.548Z",
+    "computedAt": "2026-12-09T00:48:14.539Z",
     "results": [
       {
         "title": "Analyzing Passengers' Mode Choice Behavior in an Integrated Urban Transport System: Application to BRT System at Ring Road in Greater Cairo",
@@ -1178,7 +1178,7 @@
   "31017295-e616-8014-832f-c7bdb6d62c14": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-01T21:18:54.696Z",
+    "computedAt": "2026-12-09T00:48:20.589Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -1209,11 +1209,11 @@
         "url": "https://www.semanticscholar.org/paper/05cbb359b836b7e6306d55f8c2caf29dbefa2294"
       },
       {
-        "title": "Exploring the recreational micromobility in relation to historic urban areas and social media: Insights from machine learning approaches",
+        "title": "User characteristics and preferences for micromobility use in first- and last-mile journeys in Dublin, Ireland",
         "year": 2025,
-        "venue": "Landscape and Urban Planning",
-        "publicationDate": null,
-        "url": "https://www.semanticscholar.org/paper/bf7ec228e0bc7ccbaa6fbd36256839696d396c82"
+        "venue": "Travel Behaviour & Society",
+        "publicationDate": "2025-01-01",
+        "url": "https://www.semanticscholar.org/paper/4b1ec57ff56b4b4a5b5f4b6d7f5126fff612f7f7"
       }
     ]
   },
@@ -1304,7 +1304,7 @@
   "1d717295-e616-8081-9074-ea190e4e7b6f": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-01T21:18:59.622Z",
+    "computedAt": "2026-12-09T00:48:23.699Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -1388,7 +1388,7 @@
   "1b317295-e616-8089-b35d-cdf35035f6db": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-01T21:19:02.810Z",
+    "computedAt": "2026-12-09T00:48:26.806Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
