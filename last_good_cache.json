@@ -102,7 +102,7 @@
     "journals": []
   },
   "3c817295-e616-8047-80ec-fd9de9f4e06b": {
-    "title": "조항훈",
+    "title": "",
     "engAuthors": [
       "Hanghun Jo"
     ],
@@ -439,7 +439,7 @@
     "field": "마이크로모빌리티",
     "status": "In-progress",
     "topic": "전동킥보드- route deviation",
-    "presented": true,
+    "presented": false,
     "awarded": false,
     "journals": []
   },
