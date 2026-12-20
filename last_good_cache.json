@@ -115,7 +115,9 @@
   },
   "3c817295-e616-8077-90d9-ef180ecc2873": {
     "title": "조항훈",
-    "engAuthors": [],
+    "engAuthors": [
+      "Hanghun Jo"
+    ],
     "field": "인프라 및 정책평가",
     "status": "Round 1",
     "topic": "BEVs non-exhaust emissions",
