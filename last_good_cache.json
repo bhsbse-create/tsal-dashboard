@@ -414,7 +414,7 @@
     "status": "게재 完",
     "topic": "DBRS for inter-regional bus routes",
     "presented": true,
-    "awarded": true,
+    "awarded": false,
     "journals": [
       "Transport Policy"
     ]
