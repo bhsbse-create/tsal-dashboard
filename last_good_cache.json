@@ -288,9 +288,7 @@
   },
   "31117295-e616-80a7-9761-fe5957c06da0": {
     "title": "김성아",
-    "engAuthors": [
-      "Seong-A Seren Kim"
-    ],
+    "engAuthors": [],
     "field": "통행행태 수요모형",
     "status": "In preparation",
     "topic": "GPS&목적추정",
@@ -414,7 +412,7 @@
     "status": "게재 完",
     "topic": "DBRS for inter-regional bus routes",
     "presented": true,
-    "awarded": false,
+    "awarded": true,
     "journals": [
       "Transport Policy"
     ]
