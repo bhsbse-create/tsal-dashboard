@@ -2,12 +2,12 @@
   "3d417295-e616-8045-a917-e554f696fd80": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-16T06:37:16.247Z",
+    "computedAt": "2026-12-23T10:16:06.380Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering, Part A: Systems",
+        "venue": "Journal of Transportation Engineering Part A Systems",
         "publicationDate": "2026-08-01",
         "url": "https://www.semanticscholar.org/paper/f2c059a1ff23da0caeca5f306dc113de11cd605e"
       },
@@ -86,12 +86,12 @@
   "3d417295-e616-8059-9947-cb93b665f078": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-16T06:37:17.711Z",
+    "computedAt": "2026-12-23T10:16:09.481Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering, Part A: Systems",
+        "venue": "Journal of Transportation Engineering Part A Systems",
         "publicationDate": "2026-08-01",
         "url": "https://www.semanticscholar.org/paper/f2c059a1ff23da0caeca5f306dc113de11cd605e"
       },
@@ -128,7 +128,7 @@
   "3d417295-e616-80f5-8725-fb6e47e9af29": {
     "v": 2,
     "query": "First-/last-mile",
-    "computedAt": "2026-12-16T06:37:18.985Z",
+    "computedAt": "2026-12-23T10:16:19.180Z",
     "results": [
       {
         "title": "Modeling bicycle choice behavior and its potential health impact: Case of first/last mile access to suburban rail",
@@ -170,7 +170,7 @@
   "3d417295-e616-808b-87f6-da8aa7efd7ab": {
     "v": 2,
     "query": "Transfer station clustering",
-    "computedAt": "2026-12-16T06:37:22.096Z",
+    "computedAt": "2026-12-23T10:16:20.510Z",
     "results": [
       {
         "title": "Multi-Objective Clustering Algorithm Using Ordered Weighted Averaging (OWA) Operator for Heterogeneous WSN",
@@ -212,7 +212,7 @@
   "3cd17295-e616-8070-89a6-f307a61156ed": {
     "v": 2,
     "query": "Seobu Underground Expressway",
-    "computedAt": "2026-12-16T06:37:31.280Z",
+    "computedAt": "2026-12-23T10:16:26.453Z",
     "results": [
       {
         "title": "Study on the Mitigation of Evacuation Bottlenecks in Deep Underground Tunnels through Deep Learning-Integrated Simulation",
@@ -254,7 +254,7 @@
   "3c917295-e616-80a3-9e89-f00f1968491b": {
     "v": 2,
     "query": "MaaS&SEM",
-    "computedAt": "2026-12-16T06:37:32.657Z",
+    "computedAt": "2026-12-23T10:16:29.598Z",
     "results": [
       {
         "title": "Digital Financial Readiness as a Behavioural Enabler of MaaS Adoption in Rural India: A Hybrid PLS-SEM–ANN Approach",
@@ -296,7 +296,7 @@
   "3c817295-e616-803a-8f6e-f6f3441b9e09": {
     "v": 2,
     "query": "Deep gravity model",
-    "computedAt": "2026-12-16T06:37:34.060Z",
+    "computedAt": "2026-12-23T10:16:30.951Z",
     "results": [
       {
         "title": "Determining and detailing the structure model of the Earth’s crust in the East Vietnam Sea deep basin and adjacent areas using new seismic, OBS and gravity data",
@@ -338,15 +338,8 @@
   "3c817295-e616-8047-80ec-fd9de9f4e06b": {
     "v": 2,
     "query": "Quantum Choice Model QCM",
-    "computedAt": "2026-12-16T06:37:40.755Z",
+    "computedAt": "2026-12-23T10:16:42.313Z",
     "results": [
-      {
-        "title": "A Unified Quantum Interferometric Framework for Interaction-Free Measurement and Delayed-Choice Experiments",
-        "year": 2026,
-        "venue": "",
-        "publicationDate": "2026-08-12",
-        "url": "https://www.semanticscholar.org/paper/5c7e4ca689df8f7591095185b5994662c753b9bb"
-      },
       {
         "title": "Q-SCM: A Quantum-Sequential Choice Model for Driver Mental State Evolution",
         "year": 2026,
@@ -360,6 +353,13 @@
         "venue": "Symmetry",
         "publicationDate": "2026-02-25",
         "url": "https://www.semanticscholar.org/paper/65185fdaa151c6cda5748bcf6790b9c44d6a5203"
+      },
+      {
+        "title": "Criterion Uncertainty and the Limits of Framing: Identification and Parameter-Free Tests of a Quantum-Probabilistic Choice Model",
+        "year": 2026,
+        "venue": "Research Square",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/8ac3ee09ccb87a305376c6a5f00865aa441541ad"
       },
       {
         "title": "Multi-dimensional quantum estimation and model learning framework based on variational Bayesian inference",
@@ -380,7 +380,7 @@
   "3c817295-e616-8077-90d9-ef180ecc2873": {
     "v": 2,
     "query": "BEVs non-exhaust emissions",
-    "computedAt": "2026-12-16T06:37:42.012Z",
+    "computedAt": "2026-12-23T10:16:43.586Z",
     "results": [
       {
         "title": "Orderly charging and discharging optimization method for microgrid electric vehicles based on HPSO-GASA",
@@ -422,7 +422,7 @@
   "3c817295-e616-8024-88fe-de2faf34a632": {
     "v": 2,
     "query": "travelers need maas they differ attitude-based",
-    "computedAt": "2026-12-16T06:37:42.997Z",
+    "computedAt": "2026-12-23T10:16:44.547Z",
     "results": [
       {
         "title": "Клинико-психологический анализ факторов перинатальной тревоги и депрессии",
@@ -443,7 +443,7 @@
   "3c817295-e616-800f-9ec3-c86f94855f27": {
     "v": 2,
     "query": "emerging mobility service",
-    "computedAt": "2026-12-16T06:37:46.023Z",
+    "computedAt": "2026-12-23T10:16:52.580Z",
     "results": [
       {
         "title": "Analysis of Thai’s willingness to adopt mobility-as-a-service (MaaS) in emerging urban transport system",
@@ -485,7 +485,7 @@
   "3c817295-e616-80cc-a97f-c2e0a77d5bc7": {
     "v": 2,
     "query": "Distance-dependent effects rail travel time residence–workplace",
-    "computedAt": "2026-12-16T06:37:50.260Z",
+    "computedAt": "2026-12-23T10:16:53.572Z",
     "results": [
       {
         "title": "Targeting travel and energy use after relocation: effects of a personalised intervention moderated by relocation disruptiveness",
@@ -527,12 +527,12 @@
   "3c817295-e616-80bd-970d-dea52e3f0300": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-16T06:37:51.647Z",
+    "computedAt": "2026-12-23T10:16:56.619Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering, Part A: Systems",
+        "venue": "Journal of Transportation Engineering Part A Systems",
         "publicationDate": "2026-08-01",
         "url": "https://www.semanticscholar.org/paper/f2c059a1ff23da0caeca5f306dc113de11cd605e"
       },
@@ -569,7 +569,7 @@
   "3b817295-e616-8051-97b6-cfaee8822ad8": {
     "v": 2,
     "query": "prof",
-    "computedAt": "2026-12-16T06:37:52.872Z",
+    "computedAt": "2026-12-23T10:16:58.030Z",
     "results": [
       {
         "title": "ANALISIS PEMIKIRAN PROF ALI YAFIE TERHADAP PENGELOLAAN EKOLOGI BERKELANJUTAN MELALUI PRINSIP HIFZ AL BĪʻAH",
@@ -579,11 +579,11 @@
         "url": "https://www.semanticscholar.org/paper/7e18ed4c362249d0ebb0e60510f845bad4625693"
       },
       {
-        "title": "Towards Better and More Valid Zebrafish Models of Alzheimer's Disease: A Scientific Tribute to Prof. Mikhail I. Aghajanov",
+        "title": "Evaluating the Implementation of Hospital Information System Using the HOT-Fit Framework: A Case Study at RSUD Prof. Dr. H. Aloei Saboe, Indonesia",
         "year": 2025,
-        "venue": "Journal of Neurochemistry",
-        "publicationDate": "2025-06-01",
-        "url": "https://www.semanticscholar.org/paper/007499106052f6d31f7d1d93d015927e9cde48ab"
+        "venue": "International Journal of Public Health",
+        "publicationDate": "2025-06-20",
+        "url": "https://www.semanticscholar.org/paper/a62b3b914c86dabac884c4a95a4d76d74a90ef4e"
       },
       {
         "title": "Reforming EMI in higher education: The EMI ProF as a political normative framework for policy, quality, and professionalisation",
@@ -611,7 +611,7 @@
   "3b817295-e616-80a3-828b-d5074a762413": {
     "v": 2,
     "query": "Dynamic Pricing",
-    "computedAt": "2026-12-16T06:37:57.335Z",
+    "computedAt": "2026-12-23T10:17:01.153Z",
     "results": [
       {
         "title": "Techno-economic optimization of renewable hydrogen infrastructure via AI-based dynamic pricing",
@@ -653,12 +653,12 @@
   "34217295-e616-80be-aede-c9b824fd461c": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-16T06:37:58.676Z",
+    "computedAt": "2026-12-23T10:17:02.525Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering, Part A: Systems",
+        "venue": "Journal of Transportation Engineering Part A Systems",
         "publicationDate": "2026-08-01",
         "url": "https://www.semanticscholar.org/paper/f2c059a1ff23da0caeca5f306dc113de11cd605e"
       },
@@ -695,7 +695,7 @@
   "33317295-e616-803a-8446-e0f3cc744b36": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-16T06:37:59.783Z",
+    "computedAt": "2026-12-23T10:17:03.783Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -726,18 +726,18 @@
         "url": "https://www.semanticscholar.org/paper/05cbb359b836b7e6306d55f8c2caf29dbefa2294"
       },
       {
-        "title": "User characteristics and preferences for micromobility use in first- and last-mile journeys in Dublin, Ireland",
+        "title": "Exploring the recreational micromobility in relation to historic urban areas and social media: Insights from machine learning approaches",
         "year": 2025,
-        "venue": "Travel Behaviour & Society",
-        "publicationDate": "2025-01-01",
-        "url": "https://www.semanticscholar.org/paper/4b1ec57ff56b4b4a5b5f4b6d7f5126fff612f7f7"
+        "venue": "Landscape and Urban Planning",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/bf7ec228e0bc7ccbaa6fbd36256839696d396c82"
       }
     ]
   },
   "31b17295-e616-80f8-9d54-dd7c3a020e0e": {
     "v": 2,
     "query": "Network-Proximity Line Importance assessment",
-    "computedAt": "2026-12-16T06:38:00.967Z",
+    "computedAt": "2026-12-23T10:17:06.455Z",
     "results": [
       {
         "title": "GAT-NIA: Graph Attention Network with Physical-Layer Communication Bias for UAV Swarm Node Importance Assessment",
@@ -779,7 +779,7 @@
   "31b17295-e616-80e2-8b0a-c93d853b4436": {
     "v": 2,
     "query": "M-DRT mode choice LCM",
-    "computedAt": "2026-12-16T06:38:01.758Z",
+    "computedAt": "2026-12-23T10:17:09.051Z",
     "results": [
       {
         "title": "Achieving Low Temperature Densification of GDC Electrolyte on Metal Substrate by Hydrothermal Method",
@@ -800,7 +800,7 @@
   "31b17295-e616-808f-9c6f-d733db68caa6": {
     "v": 2,
     "query": "Satisfaction uisng LCM",
-    "computedAt": "2026-12-16T06:38:02.530Z",
+    "computedAt": "2026-12-23T10:17:14.912Z",
     "results": [
       {
         "title": "Model for Digital Service Satisfaction: extending Expectation Confirmation Theory for online food ordering platforms",
@@ -842,7 +842,7 @@
   "31117295-e616-8013-9d94-d82995e94284": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-16T06:38:08.968Z",
+    "computedAt": "2026-12-23T10:17:18.273Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -850,13 +850,6 @@
         "venue": "arXiv.org",
         "publicationDate": "2026-08-20",
         "url": "https://www.semanticscholar.org/paper/e1bc09d21ab9909b402c2a0cde74720ba6a680ac"
-      },
-      {
-        "title": "Interactions between Climate Policy and Technology-Influenced Travel Behavior: Mitigating Induced Demand from Cooperative Adaptive Cruise Control",
-        "year": 2026,
-        "venue": "Transportation Research Record",
-        "publicationDate": "2026-05-09",
-        "url": "https://www.semanticscholar.org/paper/ec244d6308e686778a81ca9ee0a3b999482ed406"
       },
       {
         "title": "Machine Learning-Based Public Transit Demand Prediction and Travel Behavior Modeling",
@@ -871,6 +864,13 @@
         "venue": "Journal of Southwest Jiaotong University",
         "publicationDate": "2025-03-20",
         "url": "https://www.semanticscholar.org/paper/a4fea0bd86aeb89fb7825c1bc83041c6a61e113a"
+      },
+      {
+        "title": "Activity-Based Travel Demand Model: Unveiling the Dynamics of Modern Travel Behavior in Dublin",
+        "year": 2025,
+        "venue": "Lecture Notes in Mobility",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/017a03fc7e3775372dbf9c0384259e0fef4667a5"
       },
       {
         "title": "Research on Factors Influencing Electric Bicycle Travel Behavior Considering Demand Differences",
@@ -884,7 +884,7 @@
   "31117295-e616-80a7-9761-fe5957c06da0": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-16T06:38:10.278Z",
+    "computedAt": "2026-12-23T10:17:19.633Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -892,13 +892,6 @@
         "venue": "arXiv.org",
         "publicationDate": "2026-08-20",
         "url": "https://www.semanticscholar.org/paper/e1bc09d21ab9909b402c2a0cde74720ba6a680ac"
-      },
-      {
-        "title": "Interactions between Climate Policy and Technology-Influenced Travel Behavior: Mitigating Induced Demand from Cooperative Adaptive Cruise Control",
-        "year": 2026,
-        "venue": "Transportation Research Record",
-        "publicationDate": "2026-05-09",
-        "url": "https://www.semanticscholar.org/paper/ec244d6308e686778a81ca9ee0a3b999482ed406"
       },
       {
         "title": "Machine Learning-Based Public Transit Demand Prediction and Travel Behavior Modeling",
@@ -915,6 +908,13 @@
         "url": "https://www.semanticscholar.org/paper/a4fea0bd86aeb89fb7825c1bc83041c6a61e113a"
       },
       {
+        "title": "Activity-Based Travel Demand Model: Unveiling the Dynamics of Modern Travel Behavior in Dublin",
+        "year": 2025,
+        "venue": "Lecture Notes in Mobility",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/017a03fc7e3775372dbf9c0384259e0fef4667a5"
+      },
+      {
         "title": "Research on Factors Influencing Electric Bicycle Travel Behavior Considering Demand Differences",
         "year": 2024,
         "venue": "International Conference on Systems and Informatics",
@@ -926,7 +926,7 @@
   "31117295-e616-8007-a369-c0a9deb96b18": {
     "v": 2,
     "query": "MaaS&BERTrend",
-    "computedAt": "2026-12-16T06:38:13.409Z",
+    "computedAt": "2026-12-23T10:17:21.224Z",
     "results": [
       {
         "title": "Assessing the impact of Mobility-as-a-Service (MaaS) on sustainable urban travel behaviors: a systematic literature review",
@@ -968,7 +968,7 @@
   "31117295-e616-8043-8283-c6437ba87072": {
     "v": 2,
     "query": "DRT&CMO",
-    "computedAt": "2026-12-16T06:38:14.755Z",
+    "computedAt": "2026-12-23T10:17:24.052Z",
     "results": [
       {
         "title": "Choroidal vascularity profiles in diabetic macular oedema subtypes: a swept-source OCT angiography study",
@@ -985,13 +985,6 @@
         "url": "https://www.semanticscholar.org/paper/9c065b3bfb2a95ae39c0907e3cc1a6c86504a750"
       },
       {
-        "title": "Multiphysics modeling of lithium-ion batteries: a novel DRT-enhanced electro-thermal framework",
-        "year": 2025,
-        "venue": "Ionics (Kiel)",
-        "publicationDate": "2025-08-23",
-        "url": "https://www.semanticscholar.org/paper/46d0b7b9c0652ecc9964149d32cb6a28fdab6266"
-      },
-      {
         "title": "The Utility and Limitations of Distribution of Relaxation Times (DRT) Methods for Impedance Analysis",
         "year": 2025,
         "venue": "Journal of the Electrochemical Society",
@@ -1004,27 +997,34 @@
         "venue": "Journal of Power Sources",
         "publicationDate": "2025-02-01",
         "url": "https://www.semanticscholar.org/paper/099e9c06f041bacff1a33ae021dba63630bb73bb"
+      },
+      {
+        "title": "Optimization and Implementation Framework for Connected Demand Responsive Transit (DRT) Considering Punctuality",
+        "year": 2025,
+        "venue": "Sustainability",
+        "publicationDate": "2025-01-28",
+        "url": "https://www.semanticscholar.org/paper/87828bef2c595678f87951168b9213fdf10125cf"
       }
     ]
   },
   "31117295-e616-806b-9e6a-d8c6e20f08ff": {
     "v": 2,
     "query": "transportation infrastructure policy evaluation",
-    "computedAt": "2026-12-16T06:38:16.345Z",
+    "computedAt": "2026-12-23T10:17:31.932Z",
     "results": [
-      {
-        "title": "EVALUATING INTEGRATED URBAN TRANSPORT POLICY THROUGH THE MIKROTRANS PROGRAM IN NORTH JAKARTA: AN APPLICATION OF AGUSTINO’S POLICY EVALUATION MODEL",
-        "year": 2026,
-        "venue": "JPAP (Jurnal Penelitian Administrasi Publik)",
-        "publicationDate": "2026-10-02",
-        "url": "https://www.semanticscholar.org/paper/7c9905da774ceda79270cb5ec7dba8efeca87d7a"
-      },
       {
         "title": "Evaluation of Development Policy and Increased Integrated Public Transportation in Bandung City",
         "year": 2025,
         "venue": "Eduvest - Journal Of Universal Studies",
         "publicationDate": "2025-03-20",
         "url": "https://www.semanticscholar.org/paper/bae4b6d643c2d2a7cf71de085f063cb8259b2184"
+      },
+      {
+        "title": "Weather-Related Disruptions in Transportation and Logistics: A Systematic Literature Review and a Policy Implementation Roadmap",
+        "year": 2025,
+        "venue": "Logistics",
+        "publicationDate": "2025-02-20",
+        "url": "https://www.semanticscholar.org/paper/097170bbe9a46ebdb16ca72e81c2d3483981a7d1"
       },
       {
         "title": "Policy evaluation and performance assessment for sustainable urbanization: a study of selected city corporations in Bangladesh",
@@ -1052,21 +1052,21 @@
   "31017295-e616-8008-8327-ee9527ea4cbd": {
     "v": 2,
     "query": "transportation infrastructure policy evaluation",
-    "computedAt": "2026-12-16T06:38:17.851Z",
+    "computedAt": "2026-12-23T10:17:33.340Z",
     "results": [
-      {
-        "title": "EVALUATING INTEGRATED URBAN TRANSPORT POLICY THROUGH THE MIKROTRANS PROGRAM IN NORTH JAKARTA: AN APPLICATION OF AGUSTINO’S POLICY EVALUATION MODEL",
-        "year": 2026,
-        "venue": "JPAP (Jurnal Penelitian Administrasi Publik)",
-        "publicationDate": "2026-10-02",
-        "url": "https://www.semanticscholar.org/paper/7c9905da774ceda79270cb5ec7dba8efeca87d7a"
-      },
       {
         "title": "Evaluation of Development Policy and Increased Integrated Public Transportation in Bandung City",
         "year": 2025,
         "venue": "Eduvest - Journal Of Universal Studies",
         "publicationDate": "2025-03-20",
         "url": "https://www.semanticscholar.org/paper/bae4b6d643c2d2a7cf71de085f063cb8259b2184"
+      },
+      {
+        "title": "Weather-Related Disruptions in Transportation and Logistics: A Systematic Literature Review and a Policy Implementation Roadmap",
+        "year": 2025,
+        "venue": "Logistics",
+        "publicationDate": "2025-02-20",
+        "url": "https://www.semanticscholar.org/paper/097170bbe9a46ebdb16ca72e81c2d3483981a7d1"
       },
       {
         "title": "Policy evaluation and performance assessment for sustainable urbanization: a study of selected city corporations in Bangladesh",
@@ -1094,7 +1094,7 @@
   "31017295-e616-80a4-a4af-ceff06ae5774": {
     "v": 2,
     "query": "Development integrated model mode choice assignment",
-    "computedAt": "2026-12-16T06:38:27.619Z",
+    "computedAt": "2026-12-23T10:17:38.073Z",
     "results": [
       {
         "title": "Analyzing Passengers' Mode Choice Behavior in an Integrated Urban Transport System: Application to BRT System at Ring Road in Greater Cairo",
@@ -1136,7 +1136,7 @@
   "31017295-e616-8069-9363-cf7f96c7d0e6": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-16T06:38:32.051Z",
+    "computedAt": "2026-12-23T10:17:39.127Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -1178,7 +1178,7 @@
   "31017295-e616-8014-832f-c7bdb6d62c14": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-16T06:38:33.179Z",
+    "computedAt": "2026-12-23T10:17:41.771Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -1209,18 +1209,18 @@
         "url": "https://www.semanticscholar.org/paper/05cbb359b836b7e6306d55f8c2caf29dbefa2294"
       },
       {
-        "title": "User characteristics and preferences for micromobility use in first- and last-mile journeys in Dublin, Ireland",
+        "title": "Exploring the recreational micromobility in relation to historic urban areas and social media: Insights from machine learning approaches",
         "year": 2025,
-        "venue": "Travel Behaviour & Society",
-        "publicationDate": "2025-01-01",
-        "url": "https://www.semanticscholar.org/paper/4b1ec57ff56b4b4a5b5f4b6d7f5126fff612f7f7"
+        "venue": "Landscape and Urban Planning",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/bf7ec228e0bc7ccbaa6fbd36256839696d396c82"
       }
     ]
   },
   "31017295-e616-8018-8c72-c6766de7fedc": {
     "v": 2,
     "query": "Car-Level Concentration Transfer Station Typology Fast",
-    "computedAt": "2026-12-16T06:38:35.808Z",
+    "computedAt": "2026-12-23T10:17:42.643Z",
     "results": [
       {
         "title": "Resolving phosphorus export hotspots in the northern Lake Erie basin using integrated mass-balance and typology-based modelling.",
@@ -1262,7 +1262,7 @@
   "31017295-e616-808d-902f-d2233e893efe": {
     "v": 2,
     "query": "DBRS inter-regional bus routes",
-    "computedAt": "2026-12-16T06:38:40.054Z",
+    "computedAt": "2026-12-23T10:17:43.609Z",
     "results": [
       {
         "title": "Regional bus arrival time prediction for single segments and multiple stops based on trajectory retrieval and a mixture of experts",
@@ -1304,7 +1304,7 @@
   "1d717295-e616-8081-9074-ea190e4e7b6f": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-16T06:38:41.308Z",
+    "computedAt": "2026-12-23T10:17:44.949Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -1312,13 +1312,6 @@
         "venue": "arXiv.org",
         "publicationDate": "2026-08-20",
         "url": "https://www.semanticscholar.org/paper/e1bc09d21ab9909b402c2a0cde74720ba6a680ac"
-      },
-      {
-        "title": "Interactions between Climate Policy and Technology-Influenced Travel Behavior: Mitigating Induced Demand from Cooperative Adaptive Cruise Control",
-        "year": 2026,
-        "venue": "Transportation Research Record",
-        "publicationDate": "2026-05-09",
-        "url": "https://www.semanticscholar.org/paper/ec244d6308e686778a81ca9ee0a3b999482ed406"
       },
       {
         "title": "Machine Learning-Based Public Transit Demand Prediction and Travel Behavior Modeling",
@@ -1335,6 +1328,13 @@
         "url": "https://www.semanticscholar.org/paper/a4fea0bd86aeb89fb7825c1bc83041c6a61e113a"
       },
       {
+        "title": "Activity-Based Travel Demand Model: Unveiling the Dynamics of Modern Travel Behavior in Dublin",
+        "year": 2025,
+        "venue": "Lecture Notes in Mobility",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/017a03fc7e3775372dbf9c0384259e0fef4667a5"
+      },
+      {
         "title": "Research on Factors Influencing Electric Bicycle Travel Behavior Considering Demand Differences",
         "year": 2024,
         "venue": "International Conference on Systems and Informatics",
@@ -1346,7 +1346,7 @@
   "1b317295-e616-8021-b717-c47adfcc1425": {
     "v": 2,
     "query": "route deviation",
-    "computedAt": "2026-12-16T06:38:44.284Z",
+    "computedAt": "2026-12-23T10:17:48.034Z",
     "results": [
       {
         "title": "Entity Overlap and Generalisation in Last-Mile Route-Deviation Prediction: Evidence from Driver Holdout, Address Suppression, and Cross-Country Transfer",
@@ -1388,12 +1388,12 @@
   "1b317295-e616-8089-b35d-cdf35035f6db": {
     "v": 2,
     "query": "public transit operations",
-    "computedAt": "2026-12-16T06:38:47.392Z",
+    "computedAt": "2026-12-23T10:17:49.411Z",
     "results": [
       {
         "title": "Joint Optimization of E-Scooter and Public Transit Operations",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering, Part A: Systems",
+        "venue": "Journal of Transportation Engineering Part A Systems",
         "publicationDate": "2026-08-01",
         "url": "https://www.semanticscholar.org/paper/f2c059a1ff23da0caeca5f306dc113de11cd605e"
       },
@@ -1430,7 +1430,7 @@
   "1b217295-e616-8023-8145-fe98a281abec": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-16T06:38:52.044Z",
+    "computedAt": "2026-12-23T10:17:52.514Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -1438,13 +1438,6 @@
         "venue": "arXiv.org",
         "publicationDate": "2026-08-20",
         "url": "https://www.semanticscholar.org/paper/e1bc09d21ab9909b402c2a0cde74720ba6a680ac"
-      },
-      {
-        "title": "Interactions between Climate Policy and Technology-Influenced Travel Behavior: Mitigating Induced Demand from Cooperative Adaptive Cruise Control",
-        "year": 2026,
-        "venue": "Transportation Research Record",
-        "publicationDate": "2026-05-09",
-        "url": "https://www.semanticscholar.org/paper/ec244d6308e686778a81ca9ee0a3b999482ed406"
       },
       {
         "title": "Machine Learning-Based Public Transit Demand Prediction and Travel Behavior Modeling",
@@ -1461,6 +1454,13 @@
         "url": "https://www.semanticscholar.org/paper/a4fea0bd86aeb89fb7825c1bc83041c6a61e113a"
       },
       {
+        "title": "Activity-Based Travel Demand Model: Unveiling the Dynamics of Modern Travel Behavior in Dublin",
+        "year": 2025,
+        "venue": "Lecture Notes in Mobility",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/017a03fc7e3775372dbf9c0384259e0fef4667a5"
+      },
+      {
         "title": "Research on Factors Influencing Electric Bicycle Travel Behavior Considering Demand Differences",
         "year": 2024,
         "venue": "International Conference on Systems and Informatics",
@@ -1472,7 +1472,7 @@
   "1b217295-e616-80db-ba56-c5d9bb750796": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-16T06:38:53.142Z",
+    "computedAt": "2026-12-23T10:17:53.608Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
@@ -1503,32 +1503,32 @@
         "url": "https://www.semanticscholar.org/paper/05cbb359b836b7e6306d55f8c2caf29dbefa2294"
       },
       {
-        "title": "User characteristics and preferences for micromobility use in first- and last-mile journeys in Dublin, Ireland",
+        "title": "Exploring the recreational micromobility in relation to historic urban areas and social media: Insights from machine learning approaches",
         "year": 2025,
-        "venue": "Travel Behaviour & Society",
-        "publicationDate": "2025-01-01",
-        "url": "https://www.semanticscholar.org/paper/4b1ec57ff56b4b4a5b5f4b6d7f5126fff612f7f7"
+        "venue": "Landscape and Urban Planning",
+        "publicationDate": null,
+        "url": "https://www.semanticscholar.org/paper/bf7ec228e0bc7ccbaa6fbd36256839696d396c82"
       }
     ]
   },
   "1b217295-e616-8025-8e93-f30e6066d2b8": {
     "v": 2,
     "query": "transportation infrastructure policy evaluation",
-    "computedAt": "2026-12-16T06:38:54.393Z",
+    "computedAt": "2026-12-23T10:17:55.036Z",
     "results": [
-      {
-        "title": "EVALUATING INTEGRATED URBAN TRANSPORT POLICY THROUGH THE MIKROTRANS PROGRAM IN NORTH JAKARTA: AN APPLICATION OF AGUSTINO’S POLICY EVALUATION MODEL",
-        "year": 2026,
-        "venue": "JPAP (Jurnal Penelitian Administrasi Publik)",
-        "publicationDate": "2026-10-02",
-        "url": "https://www.semanticscholar.org/paper/7c9905da774ceda79270cb5ec7dba8efeca87d7a"
-      },
       {
         "title": "Evaluation of Development Policy and Increased Integrated Public Transportation in Bandung City",
         "year": 2025,
         "venue": "Eduvest - Journal Of Universal Studies",
         "publicationDate": "2025-03-20",
         "url": "https://www.semanticscholar.org/paper/bae4b6d643c2d2a7cf71de085f063cb8259b2184"
+      },
+      {
+        "title": "Weather-Related Disruptions in Transportation and Logistics: A Systematic Literature Review and a Policy Implementation Roadmap",
+        "year": 2025,
+        "venue": "Logistics",
+        "publicationDate": "2025-02-20",
+        "url": "https://www.semanticscholar.org/paper/097170bbe9a46ebdb16ca72e81c2d3483981a7d1"
       },
       {
         "title": "Policy evaluation and performance assessment for sustainable urbanization: a study of selected city corporations in Bangladesh",
@@ -1556,7 +1556,7 @@
   "1b217295-e616-8025-9f38-e6787c5dab7e": {
     "v": 2,
     "query": "micromobility",
-    "computedAt": "2026-12-16T06:38:55.531Z",
+    "computedAt": "2026-12-23T10:17:56.092Z",
     "results": [
       {
         "title": "Future-Powered Transportation Fleets and Mobility in Eco-Friendly Cities: Economic Scheduling Interactions for Integrated Energy Hubs via Micromobility Electric Vehicles",
