@@ -44,14 +44,14 @@
   "3d417295-e616-8011-873a-d44690f2097b": {
     "v": 2,
     "query": "Optimizing Express Stop Patterns Gyeongin Line",
-    "computedAt": "2026-12-19T06:21:42.660Z",
+    "computedAt": "2026-12-26T13:17:31.196Z",
     "results": [
       {
-        "title": "Secondary Passenger Flow Control with Flexible Stop-Skipping Train Schedule Patterns on an Oversaturated Urban Metro Line",
+        "title": "Express and Local Service Patterns in Air Metro Line Design: A Skip-Stop Hub Line Location Problem",
         "year": 2026,
-        "venue": "Journal of Transportation Engineering Part A Systems",
-        "publicationDate": "2026-12-01",
-        "url": "https://www.semanticscholar.org/paper/92c58476c50c677f8f0fd990a1281b33582a4839"
+        "venue": "Mathematics",
+        "publicationDate": "2026-12-18",
+        "url": "https://www.semanticscholar.org/paper/698a7899058465c8ae3a7a885827100bf2926667"
       },
       {
         "title": "Optimization Model of Express–Local Train Schedules under Cross-Line Operation of Suburban Railway",
@@ -1640,7 +1640,7 @@
   "3f317295-e616-8051-a031-f4be68848162": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-19T06:21:38.456Z",
+    "computedAt": "2026-12-26T13:17:25.861Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
@@ -1682,7 +1682,7 @@
   "3f317295-e616-8095-8996-e1ec94cb5303": {
     "v": 2,
     "query": "travel behavior demand model",
-    "computedAt": "2026-12-19T06:21:41.500Z",
+    "computedAt": "2026-12-26T13:17:28.773Z",
     "results": [
       {
         "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
