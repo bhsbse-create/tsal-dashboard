@@ -85,7 +85,7 @@
     "field": "신교통서비스",
     "status": "In-progress",
     "topic": "MaaS&SEM",
-    "presented": false,
+    "presented": true,
     "awarded": false,
     "journals": []
   },
@@ -309,7 +309,7 @@
     "presented": true,
     "awarded": false,
     "journals": [
-      "Transport Reviews"
+      "Cities"
     ]
   },
   "31117295-e616-8043-8283-c6437ba87072": {
